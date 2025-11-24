@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"uri": "vscode-remote://codespaces+reimagined-goggles-97w9wq65wr54c97vp/workspaces/201877359"
+		}
+	],
+	"remoteAuthority": "codespaces+reimagined-goggles-97w9wq65wr54c97vp",
+	"settings": {
+		"gitdoc.enabled": true,
+		"python-envs.defaultEnvManager": "ms-python.python:system"
+	}
+}
